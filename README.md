@@ -42,6 +42,8 @@
 
 [実際に稼働しているWebアプリを見る](https://keiba-analyzer-production-fda5.up.railway.app/)
 
+リンク先は**本番環境に近いデモ**です。本番アプリとはデザインや構成に一部違いがあります。
+
 ### 公開デモ用の認証情報
 
 - ID：`keiba`
